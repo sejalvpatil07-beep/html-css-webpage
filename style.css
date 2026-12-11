@@ -1,0 +1,215 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background-color: white;
+}
+
+header {
+    width: 100%;
+    height: 70px;
+    background-color: white;
+
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+
+    padding: 0 30px;
+}
+
+.logo {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+}
+
+.logo img {
+    width: 45px;
+    height: 45px;
+}
+
+.logo h2 {
+    color: #e75480;
+}
+
+nav {
+    display: flex;
+    gap: 25px;
+}
+
+nav a {
+    text-decoration: none;
+    color: #e75480;
+    font-size: 18px;
+}
+
+.home {
+    background-image:
+        linear-gradient(rgba(255, 192, 203, 0.15), rgba(255, 192, 203, 0.15)),
+        url("image.jpg");
+
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+
+    height: 450px;
+
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+
+    text-align: center;
+    padding-left: 40%;
+    padding-right: 5%;
+}
+
+.home h1 {
+    font-size: 35px;
+    margin-bottom: 15px;
+}
+
+.home p {
+    font-size: 18px;
+    margin-bottom: 20px;
+}
+
+.home a {
+    display: inline-block;
+    background-color: #e75480;
+    color: white;
+    padding: 12px 25px;
+    text-decoration: none;
+    border-radius: 5px;
+}
+
+.about {
+    padding: 50px;
+    text-align: center;
+    background-color: white;
+}
+
+.about h2 {
+    color: #e75480;
+    margin-bottom: 20px;
+}
+
+.about p {
+    font-size: 18px;
+    line-height: 1.5;
+    color: #555;
+}
+
+.services {
+    padding: 50px;
+    text-align: center;
+    background-color: #fff0f5;
+}
+
+.services h2 {
+    color: #e75480;
+    margin-bottom: 20px;
+}
+
+.services p {
+    font-size: 18px;
+    line-height: 1.8;
+    color: #555;
+}
+
+.service-container {
+    display: flex;
+    justify-content: center;
+    gap: 25px;
+    margin-top: 25px;
+    flex-wrap: wrap;
+}
+
+.service-box {
+    background-color: white;
+    width: 250px;
+    padding: 25px;
+    border: 1px solid #e75480;
+    border-radius: 8px;
+}
+
+.service-box h3 {
+    color: #e75480;
+    margin-bottom: 15px;
+}
+
+.service-box p {
+    font-size: 16px;
+    color: #555;
+}
+
+.contact {
+    padding: 50px;
+    text-align: center;
+    background-color: white;
+}
+
+.contact h2 {
+    color: #e75480;
+    margin-bottom: 20px;
+}
+
+.contact p {
+    font-size: 18px;
+    line-height: 1.8;
+    color: #555;
+}
+
+@media (max-width: 768px) {
+
+    header {
+        height: auto;
+        flex-direction: column;
+        padding: 15px;
+        gap: 15px;
+    }
+
+    nav {
+        gap: 15px;
+        flex-wrap: wrap;
+        justify-content: center;
+    }
+
+    nav a {
+        font-size: 15px;
+    }
+
+    .home {
+        height: 400px;
+        padding: 20px;
+    }
+
+    .home h1 {
+        font-size: 27px;
+    }
+
+    .home p {
+        font-size: 16px;
+    }
+
+    .about,
+    .services,
+    .contact {
+        padding: 30px 15px;
+    }
+
+    .service-container {
+        flex-direction: column;
+        align-items: center;
+    }
+
+    .service-box {
+        width: 100%;
+        max-width: 300px;
+    }
+
+}
